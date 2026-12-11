@@ -1,7 +1,7 @@
 {
   id: 10086,
   name: "我的自定义短剧订阅",
-  version: 14,
+  version: 15,
   author: "denis",
   apps: [
     {
@@ -70,8 +70,8 @@
           rules: [
             {
               action: "swipe",
-              actionCd: 4000,
-              actionDelay: 1200,
+              actionCd: 5000,
+              actionDelay: 200,
               name: '没匹配倒计时-跳过短剧/小游戏/直播',
               swipeArg: {
                 start: {
@@ -80,7 +80,7 @@
                 },
                 end: {
                   x: "screenWidth * 0.7",
-                  y: "screenHeight * 0.6",
+                  y: "screenHeight * 0.5",
                 },
                 duration: 100,
               },
@@ -101,7 +101,7 @@
           ],
           rules: [
             {
-              key: 3,
+              key: 1,
               name: "第1步：即将进入倒计时广告，尝试跳过",
               matches: [
                 '[text$="即将进入广告"][visibleToUser=true]',
@@ -109,8 +109,8 @@
               actionCd: 5000,
             },
             {
-              key: 4,
-              preKeys: [3],
+              key: 2,
+              preKeys: [1],
               name: '第2步：选择下一集',
               matches: 'GridView > ViewGroup[childCount=2] + ViewGroup[childCount=1]',
               actionCd: 5000,
