@@ -1,7 +1,7 @@
 {
   id: 10086,
   name: "我的自定义短剧订阅",
-  version: 15,
+  version: 16,
   author: "denis",
   apps: [
     {
@@ -66,6 +66,7 @@
           activityIds: [
             "com.dragon.read.component.shortvideo.impl.ShortSeriesActivity",
             "com.dragon.read.component.shortvideo.impl.fullscreen.ShortSeriesLandActivity",
+            "com.dragon.read.pages.main.MainFragmentActivity"
           ],
           rules: [
             {
